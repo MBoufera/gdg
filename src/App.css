@@ -2,10 +2,14 @@
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
+  padding: 0 10px;
+  box-sizing: border-box;
 }
 
 .app-container {
   width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 .app-header {
@@ -60,6 +64,14 @@
   margin-left: 10px;
 }
 
+@media (max-width: 600px) {
+  .app-header h1::before,
+  .app-header h1::after {
+    font-size: 1.8rem;
+    margin: 0 3px;
+  }
+}
+
 .subtitle {
   font-size: 1.2rem;
   color: #333;
@@ -87,12 +99,19 @@
 }
 
 @media (max-width: 768px) {
+  .App {
+    padding: 0 5px;
+  }
+
   .app-header {
     margin-bottom: 30px;
+    padding: 0 10px;
   }
   
   .app-header h1 {
     font-size: 2.5rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
   
   .app-header h1::before,
@@ -102,24 +121,32 @@
   
   .subtitle {
     font-size: 1rem;
+    padding: 0 10px;
   }
   
   .gdg-logo {
     max-width: 150px;
+    width: 100%;
+    height: auto;
   }
   
   .club-logo {
     max-width: 120px;
+    width: 100%;
+    height: auto;
   }
   
   .logo-container {
     margin-bottom: 15px;
     gap: 20px;
+    width: 100%;
+    flex-wrap: wrap;
   }
   
   .gdg-branding {
     flex-wrap: wrap;
     gap: 5px;
+    padding: 0 10px;
   }
   
   .gdg-text {
@@ -128,41 +155,60 @@
 }
 
 @media (max-width: 480px) {
+  .App {
+    padding: 0;
+  }
+
   .app-header {
     margin-bottom: 25px;
+    padding: 0 5px;
   }
   
   .app-header h1 {
-    font-size: 2rem;
+    font-size: 1.8rem;
     line-height: 1.2;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
   
   .app-header h1::before,
   .app-header h1::after {
-    font-size: 2rem;
-    margin: 0 5px;
+    font-size: 1.5rem;
+    margin: 0 3px;
   }
   
   .subtitle {
     font-size: 0.9rem;
     margin-top: 8px;
+    padding: 0 5px;
   }
   
   .gdg-logo {
     max-width: 120px;
+    width: 100%;
+    height: auto;
   }
   
   .club-logo {
     max-width: 100px;
+    width: 100%;
+    height: auto;
   }
   
   .logo-container {
     margin-bottom: 12px;
     gap: 15px;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
   }
   
   .gdg-branding {
     margin-top: 15px;
+    padding: 0 5px;
+    flex-wrap: wrap;
+    justify-content: center;
   }
   
   .gdg-small-logo {
@@ -172,6 +218,7 @@
   
   .gdg-text {
     font-size: 0.75rem;
+    text-align: center;
   }
 }
 

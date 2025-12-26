@@ -13,6 +13,13 @@ body {
   background: #FFFFFF;
   min-height: 100vh;
   padding: 20px;
+  overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -27,5 +34,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
