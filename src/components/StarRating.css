@@ -1,0 +1,95 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.star {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  transition: all 0.2s ease;
+  color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.star:hover {
+  transform: scale(1.1);
+}
+
+.star.filled {
+  color: #FF8C00;
+}
+
+.star svg {
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+  transition: all 0.2s ease;
+}
+
+.star:hover svg {
+  filter: drop-shadow(0 4px 8px rgba(255, 140, 0, 0.3));
+}
+
+.star.filled svg {
+  filter: drop-shadow(0 2px 4px rgba(255, 140, 0, 0.3));
+}
+
+.rating-text {
+  margin-left: 10px;
+  font-size: 0.95rem;
+  color: #666;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .star-rating {
+    gap: 6px;
+  }
+  
+  .star {
+    padding: 3px;
+  }
+  
+  .star svg {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .rating-text {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 5px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .star-rating {
+    gap: 4px;
+    justify-content: center;
+  }
+  
+  .star {
+    padding: 2px;
+    min-width: 44px; /* Better touch target */
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .star svg {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .rating-text {
+    font-size: 0.85rem;
+    text-align: center;
+  }
+}
+

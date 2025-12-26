@@ -1,0 +1,177 @@
+.App {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-container {
+  width: 100%;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.gdg-logo {
+  max-width: 200px;
+  height: auto;
+  object-fit: contain;
+}
+
+.club-logo {
+  max-width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.app-header h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #000;
+  position: relative;
+  display: inline-block;
+}
+
+.app-header h1::before,
+.app-header h1::after {
+  content: '{ }';
+  color: #FF8C00;
+  font-weight: 400;
+  font-size: 3.5rem;
+}
+
+.app-header h1::before {
+  margin-right: 10px;
+}
+
+.app-header h1::after {
+  margin-left: 10px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #333;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.gdg-branding {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.gdg-small-logo {
+  width: 30px;
+  height: 20px;
+}
+
+.gdg-text {
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    margin-bottom: 30px;
+  }
+  
+  .app-header h1 {
+    font-size: 2.5rem;
+  }
+  
+  .app-header h1::before,
+  .app-header h1::after {
+    font-size: 2.5rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .gdg-logo {
+    max-width: 150px;
+  }
+  
+  .club-logo {
+    max-width: 120px;
+  }
+  
+  .logo-container {
+    margin-bottom: 15px;
+    gap: 20px;
+  }
+  
+  .gdg-branding {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  
+  .gdg-text {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header {
+    margin-bottom: 25px;
+  }
+  
+  .app-header h1 {
+    font-size: 2rem;
+    line-height: 1.2;
+  }
+  
+  .app-header h1::before,
+  .app-header h1::after {
+    font-size: 2rem;
+    margin: 0 5px;
+  }
+  
+  .subtitle {
+    font-size: 0.9rem;
+    margin-top: 8px;
+  }
+  
+  .gdg-logo {
+    max-width: 120px;
+  }
+  
+  .club-logo {
+    max-width: 100px;
+  }
+  
+  .logo-container {
+    margin-bottom: 12px;
+    gap: 15px;
+  }
+  
+  .gdg-branding {
+    margin-top: 15px;
+  }
+  
+  .gdg-small-logo {
+    width: 25px;
+    height: 16px;
+  }
+  
+  .gdg-text {
+    font-size: 0.75rem;
+  }
+}
+
